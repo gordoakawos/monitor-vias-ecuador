@@ -1,0 +1,1226 @@
+[
+ {
+  "nombre": "Quito",
+  "provincia": "Pichincha",
+  "lat": -0.2186,
+  "lon": -78.5097,
+  "alias": [
+   "San Francisco de Quito"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Guayaquil",
+  "provincia": "Guayas",
+  "lat": -2.1962,
+  "lon": -79.8862,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cuenca",
+  "provincia": "Azuay",
+  "lat": -2.9006,
+  "lon": -79.0045,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Santo Domingo",
+  "provincia": "Santo Domingo de los Tsáchilas",
+  "lat": -0.253,
+  "lon": -79.1754,
+  "alias": [
+   "Santo Domingo de los Colorados"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Machala",
+  "provincia": "El Oro",
+  "lat": -3.2581,
+  "lon": -79.9554,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Manta",
+  "provincia": "Manabí",
+  "lat": -0.9677,
+  "lon": -80.7089,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Portoviejo",
+  "provincia": "Manabí",
+  "lat": -1.0546,
+  "lon": -80.4545,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Ambato",
+  "provincia": "Tungurahua",
+  "lat": -1.2491,
+  "lon": -78.6168,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Riobamba",
+  "provincia": "Chimborazo",
+  "lat": -1.6636,
+  "lon": -78.6546,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Loja",
+  "provincia": "Loja",
+  "lat": -3.9931,
+  "lon": -79.2042,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Esmeraldas",
+  "provincia": "Esmeraldas",
+  "lat": 0.9682,
+  "lon": -79.6517,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Ibarra",
+  "provincia": "Imbabura",
+  "lat": 0.3517,
+  "lon": -78.1223,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Latacunga",
+  "provincia": "Cotopaxi",
+  "lat": -0.9352,
+  "lon": -78.6155,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Quevedo",
+  "provincia": "Los Ríos",
+  "lat": -1.0286,
+  "lon": -79.4635,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Babahoyo",
+  "provincia": "Los Ríos",
+  "lat": -1.8022,
+  "lon": -79.5344,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Milagro",
+  "provincia": "Guayas",
+  "lat": -2.1347,
+  "lon": -79.5872,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Durán",
+  "provincia": "Guayas",
+  "lat": -2.17,
+  "lon": -79.838,
+  "alias": [
+   "Eloy Alfaro (Durán)"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Tulcán",
+  "provincia": "Carchi",
+  "lat": 0.8117,
+  "lon": -77.7173,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Rumichaca",
+  "provincia": "Carchi",
+  "lat": 0.816,
+  "lon": -77.663,
+  "alias": [
+   "Puente de Rumichaca"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Otavalo",
+  "provincia": "Imbabura",
+  "lat": 0.2341,
+  "lon": -78.2611,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cotacachi",
+  "provincia": "Imbabura",
+  "lat": 0.301,
+  "lon": -78.265,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Atuntaqui",
+  "provincia": "Imbabura",
+  "lat": 0.332,
+  "lon": -78.214,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cayambe",
+  "provincia": "Pichincha",
+  "lat": 0.04,
+  "lon": -78.145,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Tabacundo",
+  "provincia": "Pichincha",
+  "lat": 0.049,
+  "lon": -78.205,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Sangolquí",
+  "provincia": "Pichincha",
+  "lat": -0.331,
+  "lon": -78.448,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Machachi",
+  "provincia": "Pichincha",
+  "lat": -0.51,
+  "lon": -78.567,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Alóag",
+  "provincia": "Pichincha",
+  "lat": -0.4667,
+  "lon": -78.5833,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Tandapi",
+  "provincia": "Pichincha",
+  "lat": -0.415,
+  "lon": -78.8,
+  "alias": [
+   "Manuel Cornejo Astorga"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Calacalí",
+  "provincia": "Pichincha",
+  "lat": 0.001,
+  "lon": -78.513,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Nanegalito",
+  "provincia": "Pichincha",
+  "lat": 0.066,
+  "lon": -78.678,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Mindo",
+  "provincia": "Pichincha",
+  "lat": -0.051,
+  "lon": -78.775,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Los Bancos",
+  "provincia": "Pichincha",
+  "lat": 0.021,
+  "lon": -78.895,
+  "alias": [
+   "San Miguel de los Bancos"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pedro Vicente Maldonado",
+  "provincia": "Pichincha",
+  "lat": 0.086,
+  "lon": -79.051,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Puerto Quito",
+  "provincia": "Pichincha",
+  "lat": 0.125,
+  "lon": -79.253,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Papallacta",
+  "provincia": "Napo",
+  "lat": -0.3667,
+  "lon": -78.142,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pifo",
+  "provincia": "Pichincha",
+  "lat": -0.229,
+  "lon": -78.338,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Baeza",
+  "provincia": "Napo",
+  "lat": -0.458,
+  "lon": -77.887,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "El Chaco",
+  "provincia": "Napo",
+  "lat": -0.338,
+  "lon": -77.809,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Tena",
+  "provincia": "Napo",
+  "lat": -0.9938,
+  "lon": -77.8129,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Archidona",
+  "provincia": "Napo",
+  "lat": -0.91,
+  "lon": -77.808,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cosanga",
+  "provincia": "Napo",
+  "lat": -0.596,
+  "lon": -77.872,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Lumbaqui",
+  "provincia": "Sucumbíos",
+  "lat": 0.042,
+  "lon": -77.329,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Nueva Loja",
+  "provincia": "Sucumbíos",
+  "lat": 0.0847,
+  "lon": -76.8828,
+  "alias": [
+   "Lago Agrio"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Shushufindi",
+  "provincia": "Sucumbíos",
+  "lat": -0.186,
+  "lon": -76.646,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Coca",
+  "provincia": "Orellana",
+  "lat": -0.4625,
+  "lon": -76.9872,
+  "alias": [
+   "El Coca",
+   "Francisco de Orellana",
+   "Puerto Francisco de Orellana"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Joya de los Sachas",
+  "provincia": "Orellana",
+  "lat": -0.3,
+  "lon": -76.872,
+  "alias": [
+   "La Joya de los Sachas"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Loreto",
+  "provincia": "Orellana",
+  "lat": -0.692,
+  "lon": -77.306,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Puyo",
+  "provincia": "Pastaza",
+  "lat": -1.4924,
+  "lon": -78.0024,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Shell",
+  "provincia": "Pastaza",
+  "lat": -1.499,
+  "lon": -78.063,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Mera",
+  "provincia": "Pastaza",
+  "lat": -1.46,
+  "lon": -78.11,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Baños",
+  "provincia": "Tungurahua",
+  "lat": -1.3964,
+  "lon": -78.4247,
+  "alias": [
+   "Baños de Agua Santa"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pelileo",
+  "provincia": "Tungurahua",
+  "lat": -1.33,
+  "lon": -78.543,
+  "alias": [
+   "San Pedro de Pelileo"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Salcedo",
+  "provincia": "Cotopaxi",
+  "lat": -1.045,
+  "lon": -78.59,
+  "alias": [
+   "San Miguel de Salcedo"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pujilí",
+  "provincia": "Cotopaxi",
+  "lat": -0.958,
+  "lon": -78.696,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Zumbahua",
+  "provincia": "Cotopaxi",
+  "lat": -0.956,
+  "lon": -78.901,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "La Maná",
+  "provincia": "Cotopaxi",
+  "lat": -0.942,
+  "lon": -79.224,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Lasso",
+  "provincia": "Cotopaxi",
+  "lat": -0.746,
+  "lon": -78.612,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Guaranda",
+  "provincia": "Bolívar",
+  "lat": -1.5926,
+  "lon": -79.001,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Echeandía",
+  "provincia": "Bolívar",
+  "lat": -1.43,
+  "lon": -79.28,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Caluma",
+  "provincia": "Bolívar",
+  "lat": -1.629,
+  "lon": -79.265,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Chillanes",
+  "provincia": "Bolívar",
+  "lat": -1.976,
+  "lon": -79.063,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "San Miguel de Bolívar",
+  "provincia": "Bolívar",
+  "lat": -1.709,
+  "lon": -79.043,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Guano",
+  "provincia": "Chimborazo",
+  "lat": -1.607,
+  "lon": -78.629,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Guamote",
+  "provincia": "Chimborazo",
+  "lat": -1.933,
+  "lon": -78.71,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pallatanga",
+  "provincia": "Chimborazo",
+  "lat": -1.997,
+  "lon": -78.962,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cumandá",
+  "provincia": "Chimborazo",
+  "lat": -2.207,
+  "lon": -79.136,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Alausí",
+  "provincia": "Chimborazo",
+  "lat": -2.2,
+  "lon": -78.847,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Chunchi",
+  "provincia": "Chimborazo",
+  "lat": -2.287,
+  "lon": -78.925,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Bucay",
+  "provincia": "Guayas",
+  "lat": -2.198,
+  "lon": -79.133,
+  "alias": [
+   "General Antonio Elizalde"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "El Triunfo",
+  "provincia": "Guayas",
+  "lat": -2.333,
+  "lon": -79.389,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Naranjal",
+  "provincia": "Guayas",
+  "lat": -2.672,
+  "lon": -79.618,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Yaguachi",
+  "provincia": "Guayas",
+  "lat": -2.096,
+  "lon": -79.695,
+  "alias": [
+   "San Jacinto de Yaguachi"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Samborondón",
+  "provincia": "Guayas",
+  "lat": -1.963,
+  "lon": -79.724,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Daule",
+  "provincia": "Guayas",
+  "lat": -1.862,
+  "lon": -79.977,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Nobol",
+  "provincia": "Guayas",
+  "lat": -1.917,
+  "lon": -80.004,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pedro Carbo",
+  "provincia": "Guayas",
+  "lat": -1.833,
+  "lon": -80.233,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Balzar",
+  "provincia": "Guayas",
+  "lat": -1.364,
+  "lon": -79.905,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "El Empalme",
+  "provincia": "Guayas",
+  "lat": -1.046,
+  "lon": -79.637,
+  "alias": [
+   "Velasco Ibarra"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Progreso",
+  "provincia": "Guayas",
+  "lat": -2.409,
+  "lon": -80.373,
+  "alias": [
+   "Gómez Rendón"
+  ],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Playas",
+  "provincia": "Guayas",
+  "lat": -2.63,
+  "lon": -80.39,
+  "alias": [
+   "General Villamil"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Santa Elena",
+  "provincia": "Santa Elena",
+  "lat": -2.2262,
+  "lon": -80.8585,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "La Libertad",
+  "provincia": "Santa Elena",
+  "lat": -2.231,
+  "lon": -80.91,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Salinas",
+  "provincia": "Santa Elena",
+  "lat": -2.2145,
+  "lon": -80.9582,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Montañita",
+  "provincia": "Santa Elena",
+  "lat": -1.827,
+  "lon": -80.753,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Puerto López",
+  "provincia": "Manabí",
+  "lat": -1.559,
+  "lon": -80.811,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Jipijapa",
+  "provincia": "Manabí",
+  "lat": -1.348,
+  "lon": -80.578,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Montecristi",
+  "provincia": "Manabí",
+  "lat": -1.045,
+  "lon": -80.658,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Rocafuerte",
+  "provincia": "Manabí",
+  "lat": -0.922,
+  "lon": -80.448,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Chone",
+  "provincia": "Manabí",
+  "lat": -0.698,
+  "lon": -80.094,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Bahía de Caráquez",
+  "provincia": "Manabí",
+  "lat": -0.599,
+  "lon": -80.424,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "San Vicente",
+  "provincia": "Manabí",
+  "lat": -0.596,
+  "lon": -80.406,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Jama",
+  "provincia": "Manabí",
+  "lat": -0.2,
+  "lon": -80.265,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pedernales",
+  "provincia": "Manabí",
+  "lat": 0.072,
+  "lon": -80.052,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "El Carmen",
+  "provincia": "Manabí",
+  "lat": -0.27,
+  "lon": -79.456,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Flavio Alfaro",
+  "provincia": "Manabí",
+  "lat": -0.403,
+  "lon": -79.91,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pichincha (Manabí)",
+  "provincia": "Manabí",
+  "lat": -1.044,
+  "lon": -79.819,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "La Concordia",
+  "provincia": "Santo Domingo de los Tsáchilas",
+  "lat": 0.006,
+  "lon": -79.396,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Quinindé",
+  "provincia": "Esmeraldas",
+  "lat": 0.326,
+  "lon": -79.47,
+  "alias": [
+   "Rosa Zárate"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Atacames",
+  "provincia": "Esmeraldas",
+  "lat": 0.868,
+  "lon": -79.847,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Muisne",
+  "provincia": "Esmeraldas",
+  "lat": 0.611,
+  "lon": -80.02,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "San Lorenzo",
+  "provincia": "Esmeraldas",
+  "lat": 1.287,
+  "lon": -78.835,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Borbón",
+  "provincia": "Esmeraldas",
+  "lat": 1.088,
+  "lon": -78.987,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Lita",
+  "provincia": "Imbabura",
+  "lat": 0.871,
+  "lon": -78.459,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "El Ángel",
+  "provincia": "Carchi",
+  "lat": 0.617,
+  "lon": -77.942,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "San Gabriel",
+  "provincia": "Carchi",
+  "lat": 0.594,
+  "lon": -77.832,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Bolívar (Carchi)",
+  "provincia": "Carchi",
+  "lat": 0.506,
+  "lon": -77.903,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Mira",
+  "provincia": "Carchi",
+  "lat": 0.553,
+  "lon": -78.04,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Buena Fe",
+  "provincia": "Los Ríos",
+  "lat": -0.892,
+  "lon": -79.488,
+  "alias": [
+   "San Jacinto de Buena Fe"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Valencia",
+  "provincia": "Los Ríos",
+  "lat": -0.953,
+  "lon": -79.353,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Ventanas",
+  "provincia": "Los Ríos",
+  "lat": -1.444,
+  "lon": -79.461,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Vinces",
+  "provincia": "Los Ríos",
+  "lat": -1.555,
+  "lon": -79.752,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Montalvo",
+  "provincia": "Los Ríos",
+  "lat": -1.792,
+  "lon": -79.288,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Azogues",
+  "provincia": "Cañar",
+  "lat": -2.7397,
+  "lon": -78.8486,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Biblián",
+  "provincia": "Cañar",
+  "lat": -2.709,
+  "lon": -78.892,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cañar",
+  "provincia": "Cañar",
+  "lat": -2.558,
+  "lon": -78.938,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "El Tambo",
+  "provincia": "Cañar",
+  "lat": -2.514,
+  "lon": -78.928,
+  "alias": [
+   "Tambo"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "La Troncal",
+  "provincia": "Cañar",
+  "lat": -2.423,
+  "lon": -79.339,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Molleturo",
+  "provincia": "Azuay",
+  "lat": -2.8,
+  "lon": -79.433,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Gualaceo",
+  "provincia": "Azuay",
+  "lat": -2.892,
+  "lon": -78.777,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Paute",
+  "provincia": "Azuay",
+  "lat": -2.777,
+  "lon": -78.76,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Girón",
+  "provincia": "Azuay",
+  "lat": -3.159,
+  "lon": -79.146,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Santa Isabel",
+  "provincia": "Azuay",
+  "lat": -3.275,
+  "lon": -79.313,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Oña",
+  "provincia": "Azuay",
+  "lat": -3.475,
+  "lon": -79.166,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Saraguro",
+  "provincia": "Loja",
+  "lat": -3.621,
+  "lon": -79.237,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Catamayo",
+  "provincia": "Loja",
+  "lat": -3.986,
+  "lon": -79.358,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Cariamanga",
+  "provincia": "Loja",
+  "lat": -4.329,
+  "lon": -79.556,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Macará",
+  "provincia": "Loja",
+  "lat": -4.381,
+  "lon": -79.944,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Celica",
+  "provincia": "Loja",
+  "lat": -4.103,
+  "lon": -79.955,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Alamor",
+  "provincia": "Loja",
+  "lat": -4.023,
+  "lon": -80.023,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Vilcabamba",
+  "provincia": "Loja",
+  "lat": -4.262,
+  "lon": -79.222,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Zamora",
+  "provincia": "Zamora Chinchipe",
+  "lat": -4.0692,
+  "lon": -78.9567,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Yantzaza",
+  "provincia": "Zamora Chinchipe",
+  "lat": -3.827,
+  "lon": -78.759,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Zumba",
+  "provincia": "Zamora Chinchipe",
+  "lat": -4.868,
+  "lon": -79.135,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Gualaquiza",
+  "provincia": "Morona Santiago",
+  "lat": -3.404,
+  "lon": -78.576,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Limón Indanza",
+  "provincia": "Morona Santiago",
+  "lat": -2.97,
+  "lon": -78.428,
+  "alias": [
+   "General Leonidas Plaza"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Méndez",
+  "provincia": "Morona Santiago",
+  "lat": -2.717,
+  "lon": -78.318,
+  "alias": [
+   "Santiago de Méndez"
+  ],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Sucúa",
+  "provincia": "Morona Santiago",
+  "lat": -2.46,
+  "lon": -78.168,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Macas",
+  "provincia": "Morona Santiago",
+  "lat": -2.3087,
+  "lon": -78.1114,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Palora",
+  "provincia": "Morona Santiago",
+  "lat": -1.7,
+  "lon": -77.933,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Pasaje",
+  "provincia": "El Oro",
+  "lat": -3.326,
+  "lon": -79.807,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Santa Rosa",
+  "provincia": "El Oro",
+  "lat": -3.449,
+  "lon": -79.96,
+  "alias": [],
+  "ambiguo": true
+ },
+ {
+  "nombre": "Arenillas",
+  "provincia": "El Oro",
+  "lat": -3.551,
+  "lon": -80.064,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Huaquillas",
+  "provincia": "El Oro",
+  "lat": -3.476,
+  "lon": -80.231,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Piñas",
+  "provincia": "El Oro",
+  "lat": -3.68,
+  "lon": -79.68,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Zaruma",
+  "provincia": "El Oro",
+  "lat": -3.691,
+  "lon": -79.611,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Puerto Bolívar",
+  "provincia": "El Oro",
+  "lat": -3.265,
+  "lon": -79.995,
+  "alias": [],
+  "ambiguo": false
+ },
+ {
+  "nombre": "Ponce Enríquez",
+  "provincia": "Azuay",
+  "lat": -3.059,
+  "lon": -79.742,
+  "alias": [
+   "Camilo Ponce Enríquez"
+  ],
+  "ambiguo": false
+ }
+]

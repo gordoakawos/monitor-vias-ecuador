@@ -1,0 +1,7 @@
+[
+  {"nombre": "Guayaquil → Quito", "origen": "Guayaquil", "destino": "Quito", "pasar_por": []},
+  {"nombre": "Guayaquil → Cuenca", "origen": "Guayaquil", "destino": "Cuenca", "pasar_por": []},
+  {"nombre": "Manta → Quito", "origen": "Manta", "destino": "Quito", "pasar_por": []},
+  {"nombre": "Guayaquil → Machala", "origen": "Guayaquil", "destino": "Machala", "pasar_por": []},
+  {"nombre": "Quito → Nueva Loja (Lago Agrio)", "origen": "Quito", "destino": "Nueva Loja", "pasar_por": []}
+]

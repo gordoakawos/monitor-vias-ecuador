@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor de vías – Ecuador</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="panel">
+    <header>
+      <h1>Monitor de vías · Ecuador</h1>
+      <div id="actualizacion" class="muted">Cargando…</div>
+      <div id="aviso" hidden></div>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab activa" data-tab="estado">Estado de vías</button>
+      <button class="tab" data-tab="rutas">Rutas alternas</button>
+      <button class="tab" data-tab="fuentes">Fuentes</button>
+    </nav>
+
+    <section id="tab-estado" class="contenido">
+      <div id="contadores"></div>
+      <div class="fila">
+        <select id="f-provincia"><option value="">Todas las provincias</option></select>
+        <input id="f-texto" type="search" placeholder="Buscar vía o sector…">
+      </div>
+      <label class="check"><input type="checkbox" id="f-habilitadas"> Mostrar también vías habilitadas</label>
+      <ul id="lista"></ul>
+    </section>
+
+    <section id="tab-rutas" class="contenido" hidden>
+      <label>Ruta frecuente
+        <select id="r-fija"><option value="">— Elegir —</option></select>
+      </label>
+      <div class="fila">
+        <label>Origen <select id="r-origen"></select></label>
+        <label>Destino <select id="r-destino"></select></label>
+      </div>
+      <label>Pasar por (opcional) <select id="r-via"><option value="">—</option></select></label>
+      <label>Priorizar
+        <select id="r-criterio">
+          <option value="equilibrado">Equilibrado (tiempo + riesgo)</option>
+          <option value="riesgo">Menor riesgo</option>
+          <option value="tiempo">Menor tiempo</option>
+          <option value="distancia">Menor distancia</option>
+        </select>
+      </label>
+      <label id="r-peso-wrap">Peso del riesgo: <b id="r-peso-val">50</b>
+        <input type="range" id="r-peso" min="0" max="100" value="50">
+      </label>
+      <label>Distancia para considerar una vía afectada: <b id="r-radio-val">1.5</b> km
+        <input type="range" id="r-radio" min="0.5" max="5" step="0.5" value="1.5">
+      </label>
+      <label class="check"><input type="checkbox" id="r-evitar" checked> Descartar rutas que pasan por vías cerradas</label>
+      <label class="check"><input type="checkbox" id="r-desvios" checked> Buscar desvíos si todas las rutas están afectadas</label>
+      <button id="r-calcular" class="primario">Calcular rutas</button>
+      <div id="r-estado" class="muted"></div>
+      <ol id="r-resultados"></ol>
+      <p class="nota">Las rutas se calculan con el perfil de vehículo general de OpenStreetMap (OSRM). Verifique gálibos, puentes y pendientes para cama baja y contenedores de 40 pies antes de despachar.</p>
+    </section>
+
+    <section id="tab-fuentes" class="contenido" hidden>
+      <div id="fuentes"></div>
+      <h3>Cómo se ubican las vías</h3>
+      <p class="muted">Las fuentes oficiales publican el nombre de la vía, no sus coordenadas. El sistema identifica las localidades mencionadas (por ejemplo, «Alóag – Santo Domingo») y dibuja el tramo por carretera entre ellas. Por eso la ubicación es <b>aproximada</b>. Consulte siempre el texto oficial y el enlace a la fuente.</p>
+      <h3>Colores</h3>
+      <div id="leyenda-larga"></div>
+    </section>
+  </aside>
+  <main id="mapa"></main>
+</div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

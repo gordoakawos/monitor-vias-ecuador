@@ -1,0 +1,172 @@
+{
+ "type": "FeatureCollection",
+ "meta": {
+  "generado": null,
+  "demo": true,
+  "fuentes": []
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "demo0",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.6155,
+     -0.9352
+    ]
+   },
+   "properties": {
+    "provincia": "Cotopaxi",
+    "via": "Vía Latacunga – La Maná (EJEMPLO)",
+    "estado_original": "Cerrada",
+    "observaciones": "Deslizamiento de tierra en el sector Zumbahua",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "cerrada",
+    "nivel_etiqueta": "Cerrada / suspendida / colapsada",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Latacunga"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "demo1",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.6546,
+     -1.6636
+    ]
+   },
+   "properties": {
+    "provincia": "Chimborazo",
+    "via": "E35 Riobamba – Alausí (EJEMPLO)",
+    "estado_original": "Parcialmente habilitada",
+    "observaciones": "Paso por un carril con horario de 06h00 a 18h00",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "restringida",
+    "nivel_etiqueta": "Restringida / paso parcial",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Riobamba"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "demo2",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.1114,
+     -2.3087
+    ]
+   },
+   "properties": {
+    "provincia": "Morona Santiago",
+    "via": "Troncal Amazónica Macas – Méndez (EJEMPLO)",
+    "estado_original": "Habilitada",
+    "observaciones": "Precaución por caída de material pétreo",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "riesgo",
+    "nivel_etiqueta": "Habilitada con riesgo (deslave, lluvia…)",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Macas"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "demo3",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.0045,
+     -2.9006
+    ]
+   },
+   "properties": {
+    "provincia": "Azuay",
+    "via": "Vía Cuenca – Molleturo (EJEMPLO)",
+    "estado_original": "Suspendida",
+    "observaciones": "Colapso de la mesa vial",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "cerrada",
+    "nivel_etiqueta": "Cerrada / suspendida / colapsada",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Cuenca"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "demo4",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.887,
+     -0.458
+    ]
+   },
+   "properties": {
+    "provincia": "Napo",
+    "via": "Vía Baeza – Lumbaqui (EJEMPLO)",
+    "estado_original": "Habilitada con precaución",
+    "observaciones": "Lluvias intensas",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "riesgo",
+    "nivel_etiqueta": "Habilitada con riesgo (deslave, lluvia…)",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Baeza"
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "demo5",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -79.8862,
+     -2.1962
+    ]
+   },
+   "properties": {
+    "provincia": "Guayas",
+    "via": "Vía Guayaquil – Naranjal (EJEMPLO)",
+    "estado_original": "Habilitada",
+    "observaciones": "",
+    "alterna": "",
+    "fecha_fuente": "",
+    "fuente": "Datos de ejemplo – no reales",
+    "fuente_url": "#",
+    "nivel": "habilitada",
+    "nivel_etiqueta": "Habilitada",
+    "precision": "punto aproximado (localidad)",
+    "lugares": [
+     "Guayaquil"
+    ]
+   }
+  }
+ ]
+}
