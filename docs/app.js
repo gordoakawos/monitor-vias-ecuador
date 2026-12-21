@@ -395,12 +395,16 @@ async function buscarDesvios(o, d, rutas, radio) {
   if (!problemas.length) return [];
   const centro = f => f.geometry.type === "Point" ? f.geometry.coordinates : f.geometry.coordinates[Math.floor(f.geometry.coordinates.length / 2)];
   const directa = distKm(pt(o), pt(d));
+  // Las ciudades de paso deben quedar lejos del cierre y también fuera de las rutas ya bloqueadas;
+  // si no, OSRM vuelve a llevar el camión por el mismo tramo cerrado.
+  const bloqueadas = rutas.filter(r => r.cerrada || r.riesgo >= 30).map(r => ({ c: r.coords, b: bboxDe(r.coords) }));
+  const lejosDeRutas = l => Math.min(...bloqueadas.map(r => distPuntoLinea(pt(l), r.c, r.b, 30)));
   const candidatos = estado.lugares
     .filter(l => l !== o && l !== d)
     .map(l => ({ l, rodeo: (distKm(pt(o), pt(l)) + distKm(pt(l), pt(d))) / directa, lejos: Math.min(...problemas.map(f => distKm(pt(l), centro(f)))) }))
-    .filter(c => c.rodeo < 1.8 && c.lejos > 25)
+    .filter(c => c.rodeo < 2.2 && c.lejos > 25 && lejosDeRutas(c.l) > 12)
     .sort((a, b) => a.rodeo - b.rodeo)
-    .slice(0, 6);
+    .slice(0, 8);
   const nuevas = [];
   for (const c of candidatos) {
     try {
