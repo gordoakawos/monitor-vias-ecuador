@@ -79,6 +79,99 @@ function muestrear(coords, n) {
   return Array.from({ length: n }, (_, i) => coords[Math.round(i * paso)]);
 }
 
+
+// ---------- Consulta en vivo desde el navegador (ECU 911) ----------
+// Si el despachador abre el panel desde Ecuador, su navegador consulta directamente el
+// servicio oficial del ECU 911. Si no responde, se usan los datos de la última actualización automática.
+const ECU911_SERVICIO = "https://ecu911.gob.ec/Services/WSVias/ViasWeb.php?estado=A&and:<>:EstadoActual-id=593&order=Provincia-descripcion&limit=200&start=0";
+const ECU911_PAGINA = "https://www.ecu911.gob.ec/consulta-de-vias/";
+const RX = {
+  cerrada: /cerrad|cierre total|colaps|suspendid|suspension|no habilitad|inhabilitad|intransitable|bloquead|interrumpid|sin paso|destruid/,
+  restringida: /parcial|restring|un carril|un solo carril|media calzada|alternad|horario|intermiten|controlad|regulad|desvio|paso limitado|solo vehiculos livianos|pesados no/,
+  riesgo: /precaucion|riesgo|alerta|deslave|derrumbe|deslizamiento|hundimiento|socavon|neblina|lluvia|inundacion|material petreo|caida de material|fisura|agrietamiento|maquinaria/,
+  habilitada: /habilitad|normal|expedit|libre circulacion|abierta/,
+};
+function clasificar(est, obs) {
+  const n = t => {
+    if (!t) return null;
+    if (RX.cerrada.test(t) && !/parcial/.test(t)) return "cerrada";
+    for (const k of ["restringida", "riesgo", "habilitada"]) if (RX[k].test(t)) return k;
+    return null;
+  };
+  const e = sinTildes(est), o = sinTildes(obs);
+  let r = n(e) || n(o) || "desconocido";
+  if (r === "habilitada" && o && RX.riesgo.test(o)) r = "riesgo";
+  return r;
+}
+function buscarLugares(texto) {
+  const pats = [];
+  estado.lugares.forEach(l => [l.nombre.split(" (")[0], ...l.alias].forEach(n => pats.push([n, l])));
+  pats.sort((a, b) => b[0].length - a[0].length);
+  const base = sinTildes(texto), ocupado = new Array(texto.length + 1).fill(false), hall = [];
+  for (const [nombre, l] of pats) {
+    const fuente = l.ambiguo ? texto : base, obj = l.ambiguo ? nombre : sinTildes(nombre);
+    const re = new RegExp("(?<![\\p{L}\\d])" + obj.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}\\d])", "gu");
+    let m;
+    while ((m = re.exec(fuente))) {
+      const fin = m.index + m[0].length;
+      if (ocupado.slice(m.index, fin).some(Boolean)) continue;
+      ocupado.fill(true, m.index, fin);
+      hall.push([m.index, l]);
+    }
+  }
+  hall.sort((a, b) => a[0] - b[0]);
+  return [...new Set(hall.map(h => h[1]))];
+}
+async function tramoOSRM(a, b) {
+  const clave = `tramo|${a.nombre}|${b.nombre}`;
+  const cache = JSON.parse(localStorage.getItem("tramos") || "{}");
+  if (cache[clave]) return cache[clave];
+  const r = await fetch(`${OSRM}${a.lon},${a.lat};${b.lon},${b.lat}?overview=simplified&geometries=geojson`);
+  const j = await r.json();
+  const c = j.routes[0].geometry.coordinates;
+  cache[clave] = c;
+  try { localStorage.setItem("tramos", JSON.stringify(cache)); } catch (_) {}
+  return c;
+}
+async function consultarEnVivo(previos) {
+  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 10000);
+  const r = await fetch(ECU911_SERVICIO, { signal: ctrl.signal }); clearTimeout(t);
+  const j = await r.json();
+  const geomPrevia = new Map(previos.features.filter(f => f.geometry).map(f => [sinTildes(f.properties.provincia + "|" + f.properties.via), f]));
+  const feats = (j.data || []).filter(o => o && o.descripcion).map((o, i) => {
+    const txt = v => (v && typeof v === "object") ? (v.descripcion || v.nombre || "") : (v ?? "").toString().trim();
+    const p = {
+      provincia: txt(o.Provincia).toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase()),
+      via: txt(o.descripcion), estado_original: txt(o.EstadoActual), observaciones: txt(o.observaciones),
+      alterna: (o.DetalleViaAlterna || []).map(va => txt(va && va.Via)).filter(Boolean).join("; "),
+      fecha_fuente: "", fuente: "ECU 911 – Estado de vías (consulta en vivo)", fuente_url: ECU911_PAGINA,
+    };
+    p.nivel = clasificar(p.estado_original, p.observaciones);
+    const prev = geomPrevia.get(sinTildes(p.provincia + "|" + p.via));
+    p.precision = prev ? prev.properties.precision : "sin ubicar";
+    return { type: "Feature", id: "vivo" + i, geometry: prev ? prev.geometry : null, properties: p };
+  });
+  return {
+    type: "FeatureCollection",
+    meta: { generado: new Date().toISOString(), en_vivo: true, fuentes: [{ nombre: "ECU 911 – Estado de vías (consulta en vivo desde este navegador)", url: ECU911_PAGINA, consultado: new Date().toISOString(), ok: true, registros: feats.length }].concat((previos.meta || {}).fuentes || []) },
+    features: feats,
+  };
+}
+// Ubica en el mapa los reportes nuevos que la actualización automática todavía no tenía.
+async function ubicarFaltantes() {
+  const faltan = estado.datos.features.filter(f => !f.geometry);
+  for (const f of faltan) {
+    const p = f.properties;
+    let ls = buscarLugares(p.via);
+    if (ls.length < 2 && p.observaciones) ls = ls.concat(buscarLugares(p.observaciones).filter(l => !ls.includes(l)));
+    try {
+      if (ls.length >= 2) { f.geometry = { type: "LineString", coordinates: await tramoOSRM(ls[0], ls[1]) }; p.precision = "tramo aproximado entre localidades"; }
+      else if (ls.length === 1) { f.geometry = { type: "Point", coordinates: [ls[0].lon, ls[0].lat] }; p.precision = "punto aproximado (localidad)"; }
+    } catch (_) { /* queda sin ubicar */ }
+  }
+  if (faltan.length) pintarVias();
+}
+
 // ---------- Carga de datos ----------
 async function cargar() {
   const fuenteDatos = demo ? "data/ejemplo.json" : "data/vias.json";
@@ -90,19 +183,25 @@ async function cargar() {
   estado.datos = datos;
   estado.lugares = lugares.sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
   estado.rutas = rutas;
+  if (!demo) {
+    $("#actualizacion").textContent = "Consultando al ECU 911 en vivo…";
+    try { estado.datos = await consultarEnVivo(datos); }
+    catch (_) { /* sin acceso directo: se usan los datos de la actualización automática */ }
+  }
   pintarCabecera();
   pintarFuentes();
   llenarFiltros();
   pintarContadores();
   pintarVias();
   prepararRutas();
+  if (estado.datos.meta && estado.datos.meta.en_vivo) ubicarFaltantes();
 }
 
 function pintarCabecera() {
   const m = estado.datos.meta || {};
   const aviso = $("#aviso");
   $("#actualizacion").innerHTML = m.generado
-    ? `Datos oficiales al <b>${fmtFecha(m.generado)}</b> · ${estado.datos.features.length} reportes`
+    ? `${m.en_vivo ? "<b>En vivo</b> · ECU 911 consultado" : "Datos oficiales al"} <b>${fmtFecha(m.generado)}</b> · ${estado.datos.features.length} reportes`
     : "Aún no hay datos: la primera actualización automática está pendiente.";
   const msgs = [];
   if (demo) { aviso.classList.add("demo"); msgs.push("<b>MODO DEMOSTRACIÓN:</b> los reportes de esta vista son de ejemplo y <b>no son reales</b>. Quite «?demo» de la dirección para ver los datos oficiales."); }

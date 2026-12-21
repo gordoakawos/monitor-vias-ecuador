@@ -42,7 +42,11 @@ def main():
 
         for r in registros:
             nivel = clasificar(r["estado_original"], r["observaciones"])
-            geom, precision, lugares = geo.ubicar(r["via"], r["provincia"], r["observaciones"])
+            coords = r.pop("coordenadas", None)
+            if coords:
+                geom, precision, lugares = {"type": "Point", "coordinates": coords}, "coordenadas de la fuente oficial", []
+            else:
+                geom, precision, lugares = geo.ubicar(r["via"], r["provincia"], r["observaciones"])
             ident = hashlib.sha1(f"{r['fuente']}|{r['provincia']}|{r['via']}".encode()).hexdigest()[:12]
             features.append({
                 "type": "Feature",

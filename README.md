@@ -21,10 +21,11 @@ Panel web que muestra, sobre el mapa de carreteras de OpenStreetMap, las vías *
 Fuentes oficiales ──► scraper/ (Python, GitHub Actions 4×día) ──► docs/data/vias.json ──► docs/ (panel web, GitHub Pages)
 ```
 
-1. `scraper/fuentes/` contiene un módulo por fuente oficial. Hoy está **ECU 911 – Consulta de vías**.
+1. `scraper/fuentes/` contiene un módulo por fuente oficial. Hoy está **ECU 911 – Consulta de vías**. Se lee el mismo servicio JSON oficial que usa la página https://www.ecu911.gob.ec/consulta-de-vias/: provincia, vía, estado, observaciones y vía alterna.
 2. `scraper/clasificar.py` traduce el estado oficial a un nivel de riesgo.
 3. `scraper/geo.py` ubica el tramo afectado. Busca en el texto de la vía las localidades del catálogo `docs/data/lugares.json` y traza el tramo por carretera entre ellas. **La ubicación es aproximada.**
-4. Si ninguna fuente responde, se conservan los últimos datos y el panel avisa que están desactualizados.
+4. **Consulta en vivo:** al abrir el panel, el navegador del despachador consulta directamente al ECU 911. Si responde, se muestran los datos de ese momento. Si no, se usan los de la última actualización automática.
+5. Si ninguna fuente responde, se conservan los últimos datos y el panel avisa que están desactualizados.
 
 ## Rutas alternas
 
