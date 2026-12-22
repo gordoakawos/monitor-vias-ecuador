@@ -186,7 +186,7 @@ async function cargar() {
   if (!demo) {
     $("#actualizacion").textContent = "Consultando al ECU 911 en vivo…";
     try { estado.datos = await consultarEnVivo(datos); }
-    catch (_) { /* sin acceso directo: se usan los datos de la actualización automática */ }
+    catch (_) { estado.vivoFallo = true; /* se usan los datos de la actualización automática */ }
   }
   pintarCabecera();
   pintarFuentes();
@@ -200,11 +200,12 @@ async function cargar() {
 function pintarCabecera() {
   const m = estado.datos.meta || {};
   const aviso = $("#aviso");
-  $("#actualizacion").innerHTML = m.generado
+  $("#actualizacion").innerHTML = demo ? "Vista de demostración con reportes de ejemplo." : m.generado
     ? `${m.en_vivo ? "<b>En vivo</b> · ECU 911 consultado" : "Datos oficiales al"} <b>${fmtFecha(m.generado)}</b> · ${estado.datos.features.length} reportes`
     : "Aún no hay datos: la primera actualización automática está pendiente.";
   const msgs = [];
   if (demo) { aviso.classList.add("demo"); msgs.push("<b>MODO DEMOSTRACIÓN:</b> los reportes de esta vista son de ejemplo y <b>no son reales</b>. Quite «?demo» de la dirección para ver los datos oficiales."); }
+  if (estado.vivoFallo) msgs.push("No se pudo consultar al ECU 911 en vivo desde este navegador. Se muestran los datos de la última actualización automática.");
   const horas = m.generado ? (Date.now() - new Date(m.generado)) / 36e5 : Infinity;
   if (!demo && (m.desactualizado || horas > HORAS_DESACTUALIZADO) && m.generado) {
     msgs.push(`<b>Atención:</b> los datos tienen ${Math.round(horas)} horas. La última consulta a las fuentes oficiales no respondió. Confirme el estado de las vías por los canales oficiales.`);
