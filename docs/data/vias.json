@@ -1,16 +1,16 @@
 {
  "type": "FeatureCollection",
  "meta": {
-  "generado": "2026-12-25T12:40-05:00",
-  "ultimo_intento": "2026-12-25T12:40-05:00",
+  "generado": "2026-12-25T16:19-05:00",
+  "ultimo_intento": "2026-12-25T16:19-05:00",
   "desactualizado": true,
   "fuentes": [
    {
     "nombre": "ECU 911 – Estado de vías",
     "url": "https://www.ecu911.gob.ec/consulta-de-vias/",
-    "consultado": "2026-12-25T12:37-05:00",
+    "consultado": "2026-12-25T16:16-05:00",
     "ok": false,
-    "error": "servicio de vías del ECU 911 sin respuesta: HTTPSConnectionPool(host='ecu911.gob.ec', port=443): Max retries exceeded with url: /Services/WSVias/ViasWeb.php?estado=A&and%3A%3C%3E%3AEstadoActual-id=593&order=Provincia-descripcion&limit=200&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecu911.gob.ec', port=443) at 0x7f7521dde9c0>, 'Connection to ecu911.gob.ec timed out. (connect timeout=60)'))",
+    "error": "servicio de vías del ECU 911 sin respuesta: HTTPSConnectionPool(host='ecu911.gob.ec', port=443): Max retries exceeded with url: /Services/WSVias/ViasWeb.php?estado=A&and%3A%3C%3E%3AEstadoActual-id=593&order=Provincia-descripcion&limit=200&start=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecu911.gob.ec', port=443) at 0x7fcae5dde990>, 'Connection to ecu911.gob.ec timed out. (connect timeout=60)'))",
     "registros": 0
    }
   ],
